@@ -1,0 +1,1 @@
+let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{for(const line of s.split('\n')){if(line==='')continue;let n=1,q=false;for(const c of line){if(c==='"')q=!q;else if(c===','&&!q)n++;}console.log(n);}});
